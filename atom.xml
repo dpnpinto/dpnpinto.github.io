@@ -5,8 +5,40 @@
     <link rel="self" type="application/atom+xml" href="https://dpnpinto.github.io/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://dpnpinto.github.io/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-11-23T00:00:00+00:00</updated>
+    <updated>2026-11-30T00:00:00+00:00</updated>
     <id>https://dpnpinto.github.io/atom.xml</id>
+    <entry xml:lang="en">
+        <title>The Assurance of Systems Engineering: Linus Torvalds Puts the Brakes on the Illusion of Perfect AI Generated Code</title>
+        <published>2026-11-30T00:00:00+00:00</published>
+        <updated>2026-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Duarte Pedro Pinto
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://dpnpinto.github.io/posts/seven-post/"/>
+        <id>https://dpnpinto.github.io/posts/seven-post/</id>
+        
+        <content type="html" xml:base="https://dpnpinto.github.io/posts/seven-post/">&lt;p&gt;In an era when the tech industry frequently, and unduly, idolizes figures tied to financial speculation or the unchecked hype around Artificial Intelligence, &lt;code&gt;Linus Torvalds deserves to be recognized once again as one of humanity’s true icons&lt;&#x2F;code&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Creator of two tools that suport modern digital infrastructure (the Linux Kernel and Git), Torvalds remains, decades later, on the front line, defending technical rigor, common sense, and the integrity of free software against haste, poor quality, and negligence.&lt;&#x2F;p&gt;
+&lt;p&gt;This recent episode (November 24, 2026) on the Linux kernel mailing list serves as living, undeniable proof of why his leadership remains indispensable today.&lt;&#x2F;p&gt;
+&lt;p&gt;During the late stabilization phase of Linux version 7.4 (release candidate 5, -rc5), a massive pull request was submitted for one of Linux&#x27;s most widely used filesystems, EXT4. Over 41,000 new lines of code (41,197 insertions) were submitted, labeled as &quot;fixes&quot; and new unit tests (KUnit) created largely using Artificial Intelligence (AI) to validate future fixes, which were also AI generated.&lt;&#x2F;p&gt;
+&lt;p&gt;Although he ultimately accepted the merge after resolving serious conflicts, Linus Torvalds issued a warning to all Linux developers. He reminded them that the release candidate phase is meant for calming and stabilizing the system, not for &quot;dumping&quot; tens of thousands of lines of new code.&lt;&#x2F;p&gt;
+&lt;p&gt;With his typical, characteristic bluntness, Torvalds dismantled the risky illusion that AI generated code is infallible (&lt;code&gt;anyone with even a basic understanding of how AI works knows well that a margin of error remains at its core&lt;&#x2F;code&gt;). He demanded that AI assisted development and testing has to be carried out in separate branches and submitted only during the appropriate merge window, warning that next time he will ignore submissions of this kind.&lt;&#x2F;p&gt;
+&lt;p&gt;Despite the natural and recurring controversy over the volume and timing of the AI code, &lt;code&gt;the update, as is inherent to Linux, includes very significant performance improvements for the EXT4 filesystem&lt;&#x2F;code&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;While many let themselves be charmed by the easy promise of blind automation, Linus Torvalds once again stands as a &quot;guardian&quot; of quality and engineering responsibility.&lt;&#x2F;p&gt;
+&lt;p&gt;Linus Torvalds is someone who changes the world not through marketing or financial interests, but by demanding technical excellence.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;www.youtube.com&#x2F;@dpinto.engenharia&quot;&gt;Youtube&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;dpnpinto&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Nostalgic &amp; Punchy: Back from the Future: Learning Linux on a 2008 Magalhães</title>
         <published>2026-11-23T00:00:00+00:00</published>

@@ -82,72 +82,26 @@
   <h2>[ Linux ]</h2>
   
     <article class="page">
-  <h2><a href="https://dpnpinto.github.io/posts/fifth-post/">Gentoo for All: My Personal easy install of Gentoo (Meet Pintoo!)</a></h2>
+  <h2><a href="https://dpnpinto.github.io/posts/seven-post/">The Assurance of Systems Engineering: Linus Torvalds Puts the Brakes on the Illusion of Perfect AI Generated Code</a></h2>
   <div class="page-info">
-    <time class="smaller" datetime="2026-09-29T00:00:00+00:00">
-      Posted on September 29, 2026 at 00:00 +00
+    <time class="smaller" datetime="2026-11-30T00:00:00+00:00">
+      Posted on November 29, 2026 at 23:00 -01
     </time>
   </div>
 
   <div class="entry">
-    <h2 id="gentoo-in-2026-uncompromising-flexibility-meets-binary-speed">Gentoo in 2026: Uncompromising Flexibility Meets Binary Speed</h2>
-<p>For years, Gentoo has carried the stigma of being the "compile-everything, long wait" distribution. But if you are still dismissing it because you don't want to spend 12 hours compiling a kernel, you are missing out on the most adaptable Linux distribution on the planet. The landscape has changed. Gentoo is now a hybrid powerhouse, offering unmatched, low-level technical control alongside the instant gratification of binary packages.</p>
-<p>Here is why Gentoo should be your next deployment, whether on a daily-driver laptop or an experimental single-board computer.</p>
-<h2 id="the-unrivaled-absolute-flexibility">The Unrivaled, Absolute Flexibility</h2>
-<p>Most distributions dictate your system architecture. Gentoo asks you what you want it to be.</p>
-<p>At the heart of this is <code>Portage</code> and the USE <code>flag system</code>. Instead of installing a monolithic package with every conceivable dependency compiled in, you define the dependency graph at the source level.</p>
-<p>Building a minimal Wayland environment with River WM? Set -X -wayland-compositor globally.</p>
-<p>Want to ruthlessly strip out systemd and PulseAudio in favor of OpenRC and PipeWire? A few flags in your make.conf guarantee those libraries will never even touch your system.</p>
-<p>You control the compiler directly. By setting your CFLAGS="-O2 -march=native -pipe", every piece of code is aggressively optimized for your exact CPU instruction set.</p>
-<p>You can even strip your setup down to the bare metal—configuring a custom Linux kernel to boot directly via <code>EFISTUB</code> without an <code>initramfs</code>, achieving second boot times and a shockingly low RAM footprint. The flexibility is absolute; the system bends entirely to your will.</p>
-<p>I think the Binary Revolution (Zero Compile-Time Gatekeeping) is the secret weapon that changes the adoption game: Gentoo is a fully capable binary distribution.</p>
-<p>You no longer have to sacrifice an entire afternoon to build rust, llvm, or firefox. Gentoo’s official binary package repositories (gentoo-binhost) serve pre-compiled packages directly. By simply enabling getbinpkg in your make.conf, Portage becomes smart enough to resolve dependencies and pull the binary versions of massive packages, while still compiling what you desire from source.</p>
+    <p>In an era when the tech industry frequently, and unduly, idolizes figures tied to financial speculation or the unchecked hype around Artificial Intelligence, <code>Linus Torvalds deserves to be recognized once again as one of humanity’s true icons</code>.</p>
+<p>Creator of two tools that suport modern digital infrastructure (the Linux Kernel and Git), Torvalds remains, decades later, on the front line, defending technical rigor, common sense, and the integrity of free software against haste, poor quality, and negligence.</p>
+<p>This recent episode (November 24, 2026) on the Linux kernel mailing list serves as living, undeniable proof of why his leadership remains indispensable today.</p>
+<p>During the late stabilization phase of Linux version 7.4 (release candidate 5, -rc5), a massive pull request was submitted for one of Linux's most widely used filesystems, EXT4. Over 41,000 new lines of code (41,197 insertions) were submitted, labeled as "fixes" and new unit tests (KUnit) created largely using Artificial Intelligence (AI) to validate future fixes, which were also AI generated.</p>
+<p>Although he ultimately accepted the merge after resolving serious conflicts, Linus Torvalds issued a warning to all Linux developers. He reminded them that the release candidate phase is meant for calming and stabilizing the system, not for "dumping" tens of thousands of lines of new code.</p>
+<p>With his typical, characteristic bluntness, Torvalds dismantled the risky illusion that AI generated code is infallible (<code>anyone with even a basic understanding of how AI works knows well that a margin of error remains at its core</code>). He demanded that AI assisted development and testing has to be carried out in separate branches and submitted only during the appropriate merge window, warning that next time he will ignore submissions of this kind.</p>
+<p>Despite the natural and recurring controversy over the volume and timing of the AI code, <code>the update, as is inherent to Linux, includes very significant performance improvements for the EXT4 filesystem</code>.</p>
+<p>While many let themselves be charmed by the easy promise of blind automation, Linus Torvalds once again stands as a "guardian" of quality and engineering responsibility.</p>
+<p>Linus Torvalds is someone who changes the world not through marketing or financial interests, but by demanding technical excellence.</p>
 <ul>
-<li><a rel="external" href="https://github.com/dpnpinto/Pintoo">GitHub</a></li>
-</ul>
-</div>
-
-  <div class="page-footer">
-  </div>
-</article>
-
-    <article class="page">
-  <h2><a href="https://dpnpinto.github.io/posts/forth-post/">Meet Zezoca: My Personal AI (Running on Arch Linux!)</a></h2>
-  <div class="page-info">
-    <time class="smaller" datetime="2026-07-13T00:00:00+00:00">
-      Posted on July 13, 2026 at 00:00 +00
-    </time>
-  </div>
-
-  <div class="entry">
-    <p>Having an <code>AI</code> is fantastic. But having a personal AI running in a purely minimalist environment, controlled directly by you and configured entirely by hand? That is on a whole other level.</p>
-<p>Allow me to introduce you to <code>Zezoca</code>, my <code>custom personal AI</code>.</p>
-<p>I've always believed that true engineering requires absolute control over your tools. That's why Zezoca lives on the most beloved distribution in the Linux universe: <code>Arch Linux</code>. I didn't want a bloated, locked-down system. I wanted a lean, keyboard-driven environment where every single package is there for a reason. Interacting with Zezoca directly from the terminal, tweaking configurations in <code>Vim</code>, and managing the workflow inside my <code>DWM</code> setup makes the whole experience incredibly lightweight and efficient.</p>
-<p>This isn't just about calling an external API; it's about getting under the hood. Running my own <code>AI locally</code> gives me the freedom to dive into the architecture, optimize parallel matrix calculations using raw C and CUDA, and truly understand how the underlying models operate. It perfectly bridges my passion for hardcore system administration and artificial intelligence.</p>
-<p>In my latest video, I roll up my sleeves and walk you through how I built and deployed Zezoca on my Arch Linux System. If you want to see what happens when the <code>minimalist Linux philosophy meets AI</code>, check out the video or github below!</p>
-<ul>
-<li><a rel="external" href="https://www.youtube.com/watch?v=tPE8WkHRAcs">Youtube Video</a></li>
-<li><a rel="external" href="https://github.com/dpnpinto/PintoPAI/tree/main/zezoca">GitHub</a></li>
-</ul>
-</div>
-
-  <div class="page-footer">
-  </div>
-</article>
-
-    <article class="page">
-  <h2><a href="https://dpnpinto.github.io/posts/third-post/">Linux 7.1 is here</a></h2>
-  <div class="page-info">
-    <time class="smaller" datetime="2026-07-01T00:00:00+00:00">
-      Posted on July  1, 2026 at 00:00 +00
-    </time>
-  </div>
-
-  <div class="entry">
-    <p><code>Linux 7.1</code> Has Dropped, and <code>AI</code> is Under the Hood 🐧
-The highly anticipated Linux 7.1 update is officially live, bringing a massive milestone for software development. For this release, <code>Artificial Intelligence</code> was deployed to debug the kernel—a massive architecture that now spans over <code>43 million lines of code</code>. This is an incredible <code>showcase of how AI is transforming complex engineering</code>, optimizing the very core of the world's most widely used operating system.</p>
-<ul>
-<li><a rel="external" href="https://kernel.org">Linux Kernel</a></li>
+<li><a rel="external" href="https://www.youtube.com/@dpinto.engenharia">Youtube</a></li>
+<li><a rel="external" href="https://github.com/dpnpinto">GitHub</a></li>
 </ul>
 </div>
 
